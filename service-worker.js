@@ -1,4 +1,4 @@
-const CACHE_NAME = 'super-retro-bros-v2';
+const CACHE_NAME = 'super-retro-bros-48-v2';
 const ASSETS = [
   './',
   './index.html',
